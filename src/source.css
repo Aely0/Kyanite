@@ -1403,12 +1403,15 @@ path {
 .channelText_kU9idL {
     color: var(--soft-bright-color) !important;
 }
-.chatHeaderBar_dc83f5 {
+.chatHeaderBar_rsucr8 {
     background-color: var(--hover-color) !important;
     border-radius: 4px !important;
 }
-.chatHeaderBarText_dc83f5 {
+.chatHeaderBarText_rsucr8 {
     color: var(--hover-bright-color) !important;
+}
+.chatHeaderBar_rsucr8:after {
+    display: none !important;
 }
 .dismissButton_yOdhm_ {
     color: var(--hover-red-dark-color) !important;
