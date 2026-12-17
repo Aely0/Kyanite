@@ -6780,7 +6780,7 @@ img.sidebarHeader_4T6RB7 {
 }
 
 /* Favourites section */
-.favoritesIcon_XH4OpX > path {
+.viewIcon_XH4OpX > path {
     fill: var(--soft-bright-color) !important;
 }
 .addActionButton_XH4OpX:hover {
